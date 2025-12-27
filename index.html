@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quote App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="themeToggle">🌙</button>
+
+<div class="container">
+  <h1 class="app-title"> Quote of the day </h1>
+  <p class="subtitle">  
+    Select a topic to get your daily motivation ✨</p>
+
+  <div class="topics">
+    <div class="card" onclick="selectTopic('motivation')">Motivation</div>
+    <div class="card" onclick="selectTopic('inspiration')">Inspiration</div>
+    <div class="card" onclick="selectTopic('health')">Health</div>
+    <div class="card" onclick="selectTopic('love')">Love</div>
+    <div class="card" onclick="selectTopic('friendship')">Friendship</div>
+    <div class="card" onclick="selectTopic('gratitude')">Gratitude</div>
+  </div>
+
+  <div class="quote-box">
+    <p id="quote">Choose a topic to see quotes</p>
+    <p id="author"></p>
+  </div>
+
+  <button class="primary-btn" onclick="newQuote()">New Quote</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
